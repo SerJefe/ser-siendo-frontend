@@ -13,7 +13,9 @@ BEING CoRe                    ← marca internacional (Consulting + Resulting). 
                                 No usar tokens propios todavía: pedir confirmación antes de aplicar.
 
 Condugas S.A. BIC             ← empresa operativa de servicios públicos (gas, acueducto, alcantarillado)
-                                Sebastián Sánchez es gerente — no es cliente externo del ecosistema.
+                                Sebastián Sánchez es gerente. Condugas también es cliente de Ser Siendo,
+                                pero las piezas para Condugas SIEMPRE usan identidad Condugas (no mezclar
+                                con tokens de Ser Siendo aunque haya relación comercial).
 ```
 
 **Modos visuales** (transversales, aplican a Ser Siendo y BEING CoRe cuando esté lista):

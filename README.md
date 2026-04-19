@@ -60,5 +60,5 @@ Arrastrá la carpeta completa al paso "link code from your computer". Claude ind
 
 - **Ser Siendo Consulting** y **Ser Siendo Resulting** son sub-líneas operativas, **no marcas separadas**. Usan misma identidad visual; se diferencian solo por bajada de texto.
 - **Ser Jefe** es voz personal de Sebastián Sánchez bajo el paraguas Ser Siendo. Mismo dueño, distinto canal.
-- **Condugas** es empresa independiente del ecosistema; Sebastián es **gerente** (rol interno), no consultor externo.
+- **Condugas** es cliente de Ser Siendo Y Sebastián es su gerente (rol interno) — las dos cosas a la vez. Pero **las piezas para Condugas siempre se diseñan con identidad Condugas**, no con la de Ser Siendo. Las marcas no se funden por la relación comercial.
 - Source of truth de este design system es **este repo**. Si encontrás otra copia (en `SIENDO/metodologia/` o donde sea), está desactualizada.
