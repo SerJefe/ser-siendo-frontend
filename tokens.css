@@ -1,0 +1,126 @@
+/* ============================================================
+   Design Tokens — Ser Siendo / Ser Jefe / Condugas
+   Importa este archivo y usa las variables con var(--ss-primary)
+   ============================================================ */
+
+:root {
+  /* ---------- SER SIENDO (core) ---------- */
+  --ss-primary-900: #0A2240;
+  --ss-primary-800: #003f5c;  /* navy — primary */
+  --ss-primary-700: #1d4ed8;
+  --ss-primary-600: #2563eb;
+  --ss-primary-500: #3A86FF;  /* azul brillante */
+  --ss-primary-100: #e0f2fe;
+  --ss-primary-050: #f0f9ff;
+  --ss-accent:      #ffd60a;  /* amarillo para estados web */
+
+  /* ---------- SER JEFE (marca personal) ---------- */
+  --sj-bg-deep:  #1B3A5C;     /* navy profundo */
+  --sj-bg-mid:   #234668;     /* gradiente central */
+  --sj-gold:     #D4B86A;     /* dorado mostaza cálido (marketing) */
+  --sj-ink:      #0E2238;     /* texto oscuro sobre gold */
+
+  /* ---------- CONDUGAS (ingeniería) ---------- */
+  --cg-navy:    #1E3A8A;
+  --cg-orange:  #F5A623;
+  --cg-gold:    #F5C518;
+  --cg-ink:     #0E2238;
+  --cg-paper:   #FFFFFF;
+
+  /* ---------- Alletagia (naranja cálido secundario) ---------- */
+  --al-700: #b45309;
+  --al-600: #d97706;
+  --al-500: #f59e0b;
+  --al-100: #fde68a;
+
+  /* ---------- Grayscale Siendo ---------- */
+  --gray-50:  #f8fafc;
+  --gray-100: #f1f5f9;
+  --gray-200: #e2e8f0;
+  --gray-300: #cbd5e1;
+  --gray-400: #94a3b8;
+  --gray-500: #64748b;
+  --gray-600: #475569;
+  --gray-700: #334155;
+  --gray-800: #1e293b;
+  --gray-900: #0f172a;
+
+  /* ---------- Semántica (3 estados de empresa) ---------- */
+  --state-supervivencia:  #ef4444;  /* rojo */
+  --state-control:        #3b82f6;  /* azul */
+  --state-desarrollo:     #22c55e;  /* verde */
+  --state-arquitectura:   #a855f7;  /* púrpura */
+  --state-advertencia:    #eab308;  /* amarillo */
+
+  /* ---------- Dashboard operativo (dark mode) ---------- */
+  --op-bg:     #07090d;
+  --op-bg2:    #0c1017;
+  --op-bg3:    #111827;
+  --op-border: #1e293b;
+  --op-text:   #e2e8f0;
+  --op-muted:  #64748b;
+  --op-cyan:   #06b6d4;
+
+  /* ---------- Siendo-IA (producto, Apple style) ---------- */
+  --app-bg:          #F5F5F7;
+  --app-fg:          #1D1D1F;
+  --app-muted:       #86868B;
+  --app-border:      rgba(0, 0, 0, 0.06);
+  --app-card:        #FFFFFF;
+  --app-accent:      #007AFF;
+  --app-accent-soft: rgba(0, 122, 255, 0.08);
+  --glass-bg:        rgba(255, 255, 255, 0.72);
+  --glass-blur:      blur(20px);
+
+  /* ---------- Tipografía ---------- */
+  --font-sans:      'Inter', system-ui, sans-serif;
+  --font-serif:     'Crimson Text', 'Instrument Serif', serif;
+  --font-op:        'DM Sans', system-ui, sans-serif;
+  --font-mono:      'JetBrains Mono', monospace;
+  --font-app:       -apple-system, 'SF Pro Display', 'SF Pro Text', 'Inter', sans-serif;
+
+  /* ---------- Radius ---------- */
+  --r-sm:   6px;
+  --r-md:   8px;
+  --r-lg:   12px;
+  --r-xl:   16px;
+  --r-2xl:  24px;
+  --r-full: 9999px;
+
+  /* ---------- Shadows ---------- */
+  --shadow-sm:       0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-card:     0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-lift:     0 20px 40px rgba(0, 0, 0, 0.10);
+  --shadow-premium:  0 25px 50px rgba(0, 0, 0, 0.15);
+  --shadow-modal:    0 8px 24px rgba(0, 0, 0, 0.40);
+
+  /* ---------- Gradientes ---------- */
+  --grad-hero:       linear-gradient(135deg, #003f5c 0%, #3A86FF 50%, #58a4ff 100%);
+  --grad-sj:         linear-gradient(135deg, #1B3A5C 0%, #234668 100%);
+  --grad-method:     linear-gradient(135deg, rgba(0,63,92,0.05) 0%, rgba(255,214,10,0.05) 100%);
+
+  /* ---------- Animación ---------- */
+  --ease-premium:   cubic-bezier(0.25, 0.8, 0.25, 1);
+  --dur-fast:       0.2s;
+  --dur-base:       0.3s;
+  --dur-slow:       0.4s;
+}
+
+/* ============================================================
+   Regla: gradientes siempre 135° (diagonal ascendente).
+   Regla: hover-lift = translateY(-8px) + shadow-lift.
+   Regla: cards marketing radius 24px; controles UI 8px.
+   ============================================================ */
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-20px); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position:  200% 0; }
+}

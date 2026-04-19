@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ser Siendo · Ser Jefe · Condugas — Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./tokens.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--gray-50);
+      color: var(--gray-900);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 64px 32px; }
+    h1.doc { font-size: 48px; font-weight: 900; letter-spacing: -0.02em; }
+    h2.doc { font-size: 24px; font-weight: 700; margin: 64px 0 24px; color: var(--gray-700); }
+    .lead { color: var(--gray-600); font-size: 18px; max-width: 640px; margin-top: 16px; }
+
+    .brands { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-top: 24px; }
+    .brand {
+      border-radius: var(--r-2xl);
+      padding: 48px 32px;
+      min-height: 320px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform var(--dur-slow) var(--ease-premium), box-shadow var(--dur-slow) var(--ease-premium);
+      box-shadow: var(--shadow-card);
+    }
+    .brand:hover { transform: translateY(-8px); box-shadow: var(--shadow-premium); }
+    .brand .tag { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0.7; }
+    .brand h3 { font-size: 40px; font-weight: 900; letter-spacing: -0.02em; margin: 12px 0; }
+    .brand p  { font-size: 14px; opacity: 0.9; }
+    .brand .swatches { display: flex; gap: 8px; margin-top: 24px; }
+    .swatch { width: 32px; height: 32px; border-radius: var(--r-full); border: 2px solid rgba(255,255,255,0.5); }
+
+    /* Ser Siendo — blanco con navy */
+    .ss { background: #fff; color: var(--ss-primary-800); border: 1px solid var(--gray-200); }
+    .ss .swatch { border-color: var(--gray-200); }
+
+    /* Ser Jefe — navy + mostaza */
+    .sj { background: var(--grad-sj); color: var(--sj-gold); }
+    .sj img { max-width: 100px; height: auto; align-self: flex-start; }
+
+    /* Condugas — blanco con llama */
+    .cg { background: #fff; color: var(--cg-navy); border: 1px solid var(--gray-200); }
+    .cg img { max-width: 200px; height: auto; }
+
+    .palette { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+    .chip { padding: 20px 16px; border-radius: var(--r-lg); color: #fff; font-family: var(--font-mono); font-size: 12px; }
+    .chip.light { color: var(--gray-900); border: 1px solid var(--gray-200); }
+
+    .rules { background: #fff; border-radius: var(--r-xl); padding: 32px; border: 1px solid var(--gray-200); }
+    .rules li { margin: 8px 0; color: var(--gray-700); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1 class="doc">Design System</h1>
+    <p class="lead">Identidad visual consolidada de <strong>Ser Siendo</strong>, <strong>Ser Jefe</strong> y <strong>Condugas</strong>. Este showcase muestra las 3 marcas, su paleta, tipografía y reglas.</p>
+
+    <h2 class="doc">Las 3 marcas</h2>
+    <div class="brands">
+
+      <!-- SER SIENDO -->
+      <div class="brand ss">
+        <div>
+          <div class="tag">metodología · consultoría</div>
+          <h3>SER SIENDO</h3>
+          <p>Identidad filosófica: del ser al siendo. Tratamiento tipográfico (sin isotipo).</p>
+        </div>
+        <div class="swatches">
+          <div class="swatch" style="background:#003f5c"></div>
+          <div class="swatch" style="background:#3A86FF"></div>
+          <div class="swatch" style="background:#ffd60a"></div>
+        </div>
+      </div>
+
+      <!-- SER JEFE -->
+      <div class="brand sj">
+        <div>
+          <div class="tag" style="color:#D4B86A">desmitificando al jefe</div>
+          <h3>SER JEFE</h3>
+          <p style="color:#EAD89A">X Sebastián Sánchez — contenido IG, carruseles, formación de liderazgo.</p>
+          <img src="./assets/logos/ser-jefe/ser-jefe-mano.png" alt="Ser Jefe — mano" style="margin-top:16px;">
+        </div>
+        <div class="swatches">
+          <div class="swatch" style="background:#1B3A5C"></div>
+          <div class="swatch" style="background:#234668"></div>
+          <div class="swatch" style="background:#D4B86A"></div>
+        </div>
+      </div>
+
+      <!-- CONDUGAS -->
+      <div class="brand cg">
+        <div>
+          <div class="tag">ingeniería · servicios públicos</div>
+          <img src="./assets/logos/condugas/condugas-logo.png" alt="Condugas S.A.">
+          <p style="margin-top:16px;">Condugas S.A. BIC · Gas natural, acueducto, alcantarillado desde 2002.</p>
+        </div>
+        <div class="swatches">
+          <div class="swatch" style="background:#1E3A8A"></div>
+          <div class="swatch" style="background:#F5A623"></div>
+          <div class="swatch" style="background:#F5C518"></div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="doc">Paleta completa</h2>
+    <div class="palette">
+      <div class="chip" style="background:#003f5c">#003f5c<br><small>ss navy</small></div>
+      <div class="chip" style="background:#3A86FF">#3A86FF<br><small>ss blue</small></div>
+      <div class="chip light" style="background:#ffd60a">#ffd60a<br><small>ss accent</small></div>
+      <div class="chip" style="background:#1B3A5C">#1B3A5C<br><small>sj navy</small></div>
+      <div class="chip light" style="background:#D4B86A">#D4B86A<br><small>sj gold</small></div>
+      <div class="chip" style="background:#1E3A8A">#1E3A8A<br><small>cg navy</small></div>
+      <div class="chip" style="background:#F5A623">#F5A623<br><small>cg orange</small></div>
+      <div class="chip" style="background:#ef4444">#ef4444<br><small>supervivencia</small></div>
+      <div class="chip" style="background:#22c55e">#22c55e<br><small>desarrollo</small></div>
+      <div class="chip" style="background:#a855f7">#a855f7<br><small>arquitectura</small></div>
+      <div class="chip" style="background:#07090d">#07090d<br><small>dashboard bg</small></div>
+      <div class="chip" style="background:#06b6d4">#06b6d4<br><small>op cyan</small></div>
+    </div>
+
+    <h2 class="doc">Reglas de oro</h2>
+    <ul class="rules">
+      <li><strong>Gradientes siempre 135°</strong> — diagonal ascendente, nunca horizontales.</li>
+      <li><strong>Hover lift</strong> — <code>translateY(-8px)</code> + sombra amplificada.</li>
+      <li><strong>Contraste tipográfico</strong> — hero en <code>font-black (900)</code> junto a subtítulo <code>font-light (300)</code>.</li>
+      <li><strong>Estado = color</strong> — rojo supervivencia, azul control, verde desarrollo, púrpura arquitectura.</li>
+      <li><strong>Radius</strong> — 24px en cards marketing; 8px en controles UI.</li>
+      <li><strong>Ser Jefe dorado</strong> — usar mostaza <code>#D4B86A</code> en marketing; amarillo puro <code>#ffd60a</code> solo para estados web.</li>
+    </ul>
+  </div>
+</body>
+</html>
