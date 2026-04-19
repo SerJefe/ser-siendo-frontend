@@ -1,8 +1,24 @@
-# Design System — Ser Siendo / Ser Jefe / Condugas
+# Design System — Ecosistema Ser Siendo
 
-Sistema visual consolidado a partir de `siendo-premium.html`, `dashboard.html`, `ser_siendo.html` y `Siendo-IA/globals.css`.
+Pack visual para diseñadores de presentaciones y web del ecosistema. **Una sola fuente de verdad**: este archivo + [tokens.css](./tokens.css) + [tailwind.config.js](./tailwind.config.js).
 
-Existen **dos modos** según contexto: **Premium (light)** para web/marketing y **Dashboard (dark)** para operación.
+## 0. Árbol de marcas
+
+```
+Ser Siendo                    ← paraguas / metodología (consultoría + voz personal)
+├── Ser Siendo institucional  ← consultoría, web, metodología, dashboards
+└── Ser Jefe                  ← voz personal de Sebastián Sánchez (IG, carruseles, contenido)
+
+BEING CoRe                    ← marca internacional (Consulting + Resulting). EN PULIDO — ver §13.2
+                                No usar tokens propios todavía: pedir confirmación antes de aplicar.
+
+Condugas S.A. BIC             ← empresa operativa de servicios públicos (gas, acueducto, alcantarillado)
+                                Sebastián Sánchez es gerente — no es cliente externo del ecosistema.
+```
+
+**Modos visuales** (transversales, aplican a Ser Siendo y BEING CoRe cuando esté lista):
+- **Premium (light)** — web/marketing/presentaciones para clientes
+- **Dashboard (dark)** — herramientas operativas internas
 
 ---
 
@@ -18,10 +34,10 @@ Existen **dos modos** según contexto: **Premium (light)** para web/marketing y 
 --ss-primary-100: #e0f2fe
 --ss-primary-050: #f0f9ff
 
---ss-accent:      #ffd60a   /* amarillo dorado */
+--ss-accent:      #ffd60a   /* amarillo dorado (estados web) */
 ```
 
-### Alletagia (naranja cálido — secundario)
+### Alletagia (naranja cálido — secundario en Ser Siendo)
 ```
 --al-700: #b45309
 --al-600: #d97706
@@ -37,7 +53,7 @@ Existen **dos modos** según contexto: **Premium (light)** para web/marketing y 
 800:#1e293b 900:#0f172a
 ```
 
-### Semántica por estado (los 3 estados de empresa)
+### Semántica por estado (los 3 estados de empresa — metodología Ser Siendo)
 ```
 Supervivencia (rojo):    #ef4444 / #dc2626 / #991b1b
 Control (azul):          #3b82f6 / #1d4ed8 / #1e40af
@@ -46,7 +62,7 @@ Arquitectura (púrpura):  #a855f7 / #7c3aed / #6d28d9
 Advertencia (amarillo):  #eab308 / #ca8a04
 ```
 
-### Dashboard dark mode
+### Dashboard dark mode (operación)
 ```
 --bg:      #07090d
 --bg2:     #0c1017
@@ -63,7 +79,7 @@ Advertencia (amarillo):  #eab308 / #ca8a04
 
 ### Stacks
 ```css
-/* Premium / marketing */
+/* Premium / marketing — Ser Siendo */
 --font-sans:   'Inter', system-ui, sans-serif;
 --font-serif:  'Crimson Text', 'Instrument Serif', serif;
 
@@ -71,7 +87,7 @@ Advertencia (amarillo):  #eab308 / #ca8a04
 --font-sans-op: 'DM Sans', system-ui, sans-serif;
 --font-mono:    'JetBrains Mono', monospace;
 
-/* Siendo-IA (producto) */
+/* Siendo-IA (producto interno) */
 --font-app: -apple-system, 'SF Pro Display', 'SF Pro Text', 'Inter', sans-serif;
 ```
 
@@ -92,6 +108,8 @@ xs:12  sm:14  base:16  lg:18  xl:20  2xl:24  3xl:30
 - H3: `text-3xl font-bold` (30px)
 - Cuerpo destacado: `text-xl font-light` (20px / 300)
 - Cuerpo: `text-base` (16px / 400)
+
+Ver [assets/fonts/FONTS.md](./assets/fonts/FONTS.md) para descarga e instalación.
 
 ---
 
@@ -121,7 +139,7 @@ xs:12  sm:14  base:16  lg:18  xl:20  2xl:24  3xl:30
 ## 5. Shadows
 
 ```css
-/* Siendo-IA (sutil) */
+/* Sutiles (app interna) */
 --shadow-card:       0 1px 3px rgba(0,0,0,0.04);
 --shadow-card-hover: 0 4px 12px rgba(0,0,0,0.06);
 
@@ -172,7 +190,6 @@ background: linear-gradient(135deg,
 ## 7. Glassmorphism / Backdrop
 
 ```css
-/* Siendo-IA */
 --glass-bg:     rgba(255,255,255,0.72);
 --glass-blur:   blur(20px);
 --glass-border: rgba(0,0,0,0.04);
@@ -221,7 +238,7 @@ backdrop-filter: blur(12px);
 ## 9. Scrollbar
 
 ```css
-/* Light / Siendo-IA (casi invisible) */
+/* Light (casi invisible) */
 ::-webkit-scrollbar { width: 5px; }
 ::-webkit-scrollbar-thumb {
   background: rgba(0,0,0,0.12);
@@ -253,14 +270,14 @@ xl:  1280px
 
 ## 11. Reglas de uso por marca
 
-| Marca | Base | Acento | Tipo | Modo |
+| Marca / contexto | Base | Acento | Tipo titular | Modo |
 |---|---|---|---|---|
-| **Ser Siendo** | `#003f5c` | `#ffd60a` / `#3A86FF` | Inter + Crimson | Light |
-| **Ser Jefe** | `#003f5c` | `#ffd60a` | Inter | Light |
-| **Alletagia** | `#003f5c` | `#f59e0b` (naranja) | Inter | Light |
-| **Condugas** | Siendo gray 800 | `#ef4444` (rojo crisis) | Inter | Light/mixto |
-| **Siendo-IA (app)** | `#F5F5F7` | `#007AFF` (Apple blue) | SF Pro | Light, glass |
-| **Dashboard operativo** | `#07090d` | `#06b6d4` (cyan) | DM Sans + JetBrains | Dark |
+| **Ser Siendo institucional** | `#003f5c` navy | `#ffd60a` / `#3A86FF` | Inter Black + Crimson | Light |
+| **Ser Jefe** (voz personal) | `#1B3A5C` navy profundo | `#D4B86A` dorado mostaza | Inter Black condensada | Light |
+| **BEING CoRe** | ⏳ pendiente | ⏳ pendiente | ⏳ pendiente | ⏳ pendiente |
+| **Condugas S.A. BIC** | blanco | `#1E3A8A` navy + `#F5A623` naranja | Sans bold | Light/mixto |
+| Dashboard operativo | `#07090d` | `#06b6d4` cyan | DM Sans + JetBrains | Dark |
+| Siendo-IA (app interna) | `#F5F5F7` | `#007AFF` | SF Pro | Light, glass |
 
 ---
 
@@ -275,15 +292,13 @@ xl:  1280px
 
 ---
 
----
+## 13. Identidad visual por marca
 
-## 13. Identidad visual por marca (desde Canva)
+### 13.1 Ser Siendo (paraguas)
 
-Extraído de los designs reales en Canva. Brand kits registrados: `Condugas Sa` (kAGQBbNMZ7Y), `SER JEFE` (kAGnKVQJcGk), y uno sin nombre (kAEwRVe6NaE, probable Ser Siendo).
+#### 13.1.a Ser Siendo institucional — tratamiento tipográfico
 
-### 13.1 Ser Siendo — tratamiento tipográfico (sin logo)
-
-**Decisión actual:** Ser Siendo **no usa isotipo gráfico por ahora.** El triskele celta que aparece en algunos designs antiguos queda fuera de uso hasta decisión de marca. Solo tratamiento tipográfico.
+**Decisión actual:** Ser Siendo **no usa isotipo gráfico**. Solo tratamiento tipográfico. El triskele celta de designs antiguos queda fuera de uso hasta nueva decisión de marca.
 
 **Wordmark oficial:**
 ```
@@ -295,7 +310,15 @@ SER SIENDO
 
 **Concepto:** el nombre expresa el movimiento **ser (estado) → siendo (proceso)**. Identidad filosófica antes que gráfica.
 
-### 13.2 Ser Jefe — X Sebastián Sánchez
+**Sub-líneas operativas** (mismo libro de marca, mismas paletas y tipos):
+- **Ser Siendo Consulting** — consultoría, diagnósticos, metodología.
+- **Ser Siendo Resulting** — implementación operativa, resultados, ERP/Odoo.
+
+Estas dos sub-líneas **no tienen identidad visual propia separada**. Se diferencian por contexto y bajada de texto, no por color o tipografía. (Cuando madure **BEING CoRe** §13.2, será la versión internacional unificada de ambas.)
+
+#### 13.1.b Ser Jefe — voz personal de Sebastián Sánchez
+
+Submarca personal dentro del paraguas Ser Siendo. **Mismo dueño, distinto canal:** Ser Siendo habla institucional; Ser Jefe habla en primera persona.
 
 **Handle:** `@ser.jefe_SebastiánSánchez`
 **Tagline oficial:** `DESMITIFICANDO Y DANDO VALOR AL JEFE`
@@ -309,14 +332,31 @@ SER SIENDO
 --sj-ink:       #0E2238   /* texto oscuro sobre gold */
 ```
 
-**Diferencia importante vs. CSS:** los designs de Canva usan un **dorado mostaza/terroso** (`#D4B86A` aprox), no el `#ffd60a` saturado del código. Para piezas de marketing respeta el mostaza; el amarillo puro queda para hovers/estados en web.
+**Diferencia importante vs. CSS web:** los designs de Canva usan un **dorado mostaza/terroso** (`#D4B86A` aprox), no el `#ffd60a` saturado del código. Para piezas de marketing respeta el mostaza; el amarillo puro queda para hovers/estados en web.
 
 **Elementos gráficos recurrentes:**
 - Mano dorada (palma impresa) como símbolo central
 - Cerebro ilustrado (ref. pensamiento / metodología)
 - Fondos planos azul marino con gradiente vertical sutil
 
-**Tipo:** Sans-serif bold condensada para títulos (probable Inter Black / Montserrat Black), title-case o UPPERCASE con letter-spacing amplio para taglines.
+**Tipo:** Sans-serif bold condensada para títulos (Inter Black o Montserrat Black), title-case o UPPERCASE con letter-spacing amplio para taglines.
+
+---
+
+### 13.2 BEING CoRe — marca internacional (EN PULIDO)
+
+> ⚠️ **Identidad en construcción.** No improvisar tokens, logos ni paleta. Pedir alineación antes de aplicar a piezas finales.
+
+**Concepto:** versión internacional unificada de **Ser Siendo Consulting + Resulting**. El nombre comprime ambas (`Co + Re`) en una sola marca pensada para mercado fuera de Colombia.
+
+**Estado al 2026-04-19:**
+- Nombre confirmado: **BEING CoRe** (capitalización así, "Co" y "Re" juntos en mayúsculas iniciales).
+- Paleta, tipografía y logo: **pendientes**. No usar derivados directos de Ser Siendo sin confirmación; la idea es que tenga identidad propia internacional, no traducción literal.
+- Brief, brand kit y assets: a definir.
+
+**Para diseñadores:** si una pieza requiere BEING CoRe, parar y pedir el brief actualizado. No reciclar tokens de Ser Siendo "por mientras".
+
+---
 
 ### 13.3 Condugas S.A. BIC — Ingeniería
 
@@ -326,8 +366,8 @@ SER SIENDO
 
 **Isotipo:** llama dual estilizada (gota de gas) — dos trazos que se entrelazan.
 ```
-llama-izq:   azul marino  #1E3A8A aprox (gas natural)
-llama-der:   naranja       #F5A623 aprox (combustión)
+llama-izq:   azul marino    #1E3A8A aprox (gas natural)
+llama-der:   naranja        #F5A623 aprox (combustión)
 contorno:    amarillo dorado #F5C518 aprox (envolvente circular)
 ```
 
@@ -349,42 +389,46 @@ contorno:    amarillo dorado #F5C518 aprox (envolvente circular)
 --cg-paper:   #FFFFFF
 ```
 
-### 13.4 Matriz cruzada (aplicación rápida)
+---
 
-| Pieza | Base | Tipo titular | Acento | Logo |
-|---|---|---|---|---|
-| Post IG Ser Jefe | `#1B3A5C` | Inter Black | `#D4B86A` | mano dorada |
-| Carrusel serio Ser Jefe | navy gradient | sans condensada | mostaza + blanco | cerebro / mano |
-| Logo Ser Siendo | blanco | n/a | triskele dorado | triskele |
-| Brochure Condugas | blanco | sans bold navy | naranja | llama dual |
-| Dashboard operativo | `#07090d` | DM Sans | cyan `#06b6d4` | n/a |
-| App Siendo-IA | `#F5F5F7` | SF Pro | `#007AFF` | n/a |
+### 13.4 Matriz cruzada (aplicación rápida por pieza)
 
-### 13.5 Brand kits Canva (IDs)
-
-| Brand kit | ID | Nombre |
-|---|---|---|
-| Principal (sin nombre, probable Ser Siendo) | `kAEwRVe6NaE` | — |
-| Condugas | `kAGQBbNMZ7Y` | `Condugas Sa` |
-| Ser Jefe | `kAGnKVQJcGk` | `SER JEFE` |
-
-### 13.6 Piezas de referencia Canva (designs clave)
-
-- **Ser Siendo logo:** [canva.com/d/HPgNd3G205c1sVs](https://www.canva.com/d/HPgNd3G205c1sVs) (`DAGptTU69GE`)
-- **@ser.jefe identidad:** [canva.com/d/W4qN0e-s0pgyH8F](https://www.canva.com/d/W4qN0e-s0pgyH8F) (`DAGplzZD0TI`)
-- **EL JEFE CON SENTIDO** (24 pgs, flagship): [canva.com/d/6PQTwb3G8litW4g](https://www.canva.com/d/6PQTwb3G8litW4g) (`DAGj_I1QUBQ`)
-- **Carrusel SERJEFE:** [canva.com/d/sgVseCaCCR6jUai](https://www.canva.com/d/sgVseCaCCR6jUai) (`DAGnKnorXIc`)
-- **About Condugas** (16 pgs brand book): [canva.com/d/S0Rf3oI-0WUfcXO](https://www.canva.com/d/S0Rf3oI-0WUfcXO) (`DAGiGmIaga8`)
-- **CONDUGAS isotipo:** [canva.com/d/2ohdl5penkv-OrK](https://www.canva.com/d/2ohdl5penkv-OrK) (`DAGuxI_ce00`)
-- **Brochure Condugas CL:** [canva.com/d/t2kom8VG8ya9j77](https://www.canva.com/d/t2kom8VG8ya9j77) (`DAGP2HsIjZk`)
+| Pieza | Marca | Base | Tipo titular | Acento | Logo |
+|---|---|---|---|---|---|
+| Post IG `@ser.jefe` | Ser Jefe | `#1B3A5C` | Inter Black | `#D4B86A` | mano dorada |
+| Carrusel serio Ser Jefe | Ser Jefe | navy gradient | sans condensada | mostaza + blanco | cerebro / mano |
+| Web Ser Siendo (consulting) | Ser Siendo | blanco | Inter Black + Crimson | `#003f5c` / `#ffd60a` | wordmark |
+| Presentación cliente Resulting | Ser Siendo | blanco | Inter Black | `#003f5c` | wordmark |
+| Cualquier pieza BEING CoRe | BEING CoRe | ⏳ | ⏳ | ⏳ | ⏳ pedir brief |
+| Brochure Condugas | Condugas | blanco | sans bold navy | naranja `#F5A623` | llama dual |
+| Dashboard operativo | interno | `#07090d` | DM Sans | cyan `#06b6d4` | n/a |
 
 ---
 
-## Fuentes de verdad
+### 13.5 Brand kits Canva
 
-- [Siendo-IA/frontend/src/app/globals.css](../../Siendo-IA/frontend/src/app/globals.css) — tokens app (oficial)
-- [github.com/SerJefe/siendo-apps/siendo-premium.html](https://github.com/SerJefe/siendo-apps/blob/main/siendo-premium.html) — premium web
+| Brand kit | ID | Nombre |
+|---|---|---|
+| Ser Siendo (principal) | `kAEwRVe6NaE` | — |
+| Condugas | `kAGQBbNMZ7Y` | `Condugas Sa` |
+| Ser Jefe | `kAGnKVQJcGk` | `SER JEFE` |
+| BEING CoRe | — | (no creado, pendiente) |
+
+### 13.6 Piezas Canva de referencia
+
+- **Ser Siendo logo:** [canva.com/d/HPgNd3G205c1sVs](https://www.canva.com/d/HPgNd3G205c1sVs)
+- **@ser.jefe identidad:** [canva.com/d/W4qN0e-s0pgyH8F](https://www.canva.com/d/W4qN0e-s0pgyH8F)
+- **EL JEFE CON SENTIDO** (24 pgs, flagship): [canva.com/d/6PQTwb3G8litW4g](https://www.canva.com/d/6PQTwb3G8litW4g)
+- **Carrusel SERJEFE:** [canva.com/d/sgVseCaCCR6jUai](https://www.canva.com/d/sgVseCaCCR6jUai)
+- **About Condugas** (16 pgs brand book): [canva.com/d/S0Rf3oI-0WUfcXO](https://www.canva.com/d/S0Rf3oI-0WUfcXO)
+- **CONDUGAS isotipo:** [canva.com/d/2ohdl5penkv-OrK](https://www.canva.com/d/2ohdl5penkv-OrK)
+- **Brochure Condugas CL:** [canva.com/d/t2kom8VG8ya9j77](https://www.canva.com/d/t2kom8VG8ya9j77)
+
+---
+
+## Fuentes técnicas (referencia para devs)
+
+- [Siendo-IA/frontend/src/app/globals.css](../Siendo-IA/frontend/src/app/globals.css) — tokens producto interno
+- [github.com/SerJefe/siendo-apps/siendo-premium.html](https://github.com/SerJefe/siendo-apps/blob/main/siendo-premium.html) — premium web Ser Siendo
 - [github.com/SerJefe/siendo-apps/dashboard.html](https://github.com/SerJefe/siendo-apps/blob/main/dashboard.html) — dashboard dark
 - [github.com/SerJefe/Guias_seguidores/ser_siendo.html](https://github.com/SerJefe/Guias_seguidores/blob/main/ser_siendo.html) — landing metodología
-- `SIENDO/metodologia/Guia_Diseno_Carrusel_SERJEFE_v2.pdf` — guía carruseles Ser Jefe
-- **Canva brand kits:** `kAEwRVe6NaE` (principal), `kAGQBbNMZ7Y` (Condugas Sa), `kAGnKVQJcGk` (SER JEFE)

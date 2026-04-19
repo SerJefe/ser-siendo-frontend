@@ -1,5 +1,6 @@
 /* ============================================================
-   Design Tokens — Ser Siendo / Ser Jefe / Condugas
+   Design Tokens — Ecosistema Ser Siendo
+   Marcas: Ser Siendo (con Ser Jefe) · BEING CoRe (en pulido) · Condugas
    Importa este archivo y usa las variables con var(--ss-primary)
    ============================================================ */
 
@@ -14,13 +15,17 @@
   --ss-primary-050: #f0f9ff;
   --ss-accent:      #ffd60a;  /* amarillo para estados web */
 
-  /* ---------- SER JEFE (marca personal) ---------- */
+  /* ---------- SER JEFE (voz personal bajo Ser Siendo) ---------- */
   --sj-bg-deep:  #1B3A5C;     /* navy profundo */
   --sj-bg-mid:   #234668;     /* gradiente central */
   --sj-gold:     #D4B86A;     /* dorado mostaza cálido (marketing) */
   --sj-ink:      #0E2238;     /* texto oscuro sobre gold */
 
-  /* ---------- CONDUGAS (ingeniería) ---------- */
+  /* ---------- BEING CoRe (marca internacional — EN PULIDO) ----------
+     Identidad pendiente. NO improvisar tokens. Pedir brief antes de aplicar.
+     ---------------------------------------------------------------- */
+
+  /* ---------- CONDUGAS (ingeniería — Sebastián gerente) ---------- */
   --cg-navy:    #1E3A8A;
   --cg-orange:  #F5A623;
   --cg-gold:    #F5C518;
